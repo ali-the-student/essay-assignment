@@ -1,0 +1,11 @@
+# AI Tools and Learning: What the Research Tells Us
+
+The research paints a consistent picture: AI tools can help or hurt learning, and the difference comes down to how you use them.
+
+The most striking finding is from Shen and Tamkin's experiment at Anthropic, where software engineers learning a new Python library scored 17% lower on comprehension when they had AI assistance. But the story gets more interesting when you look at _what_ they did with the AI. Engineers who handed off code generation to the AI scored below 40%, while those who asked the AI conceptual questions — and wrote the code themselves — scored at or above the no-AI group. Jost et al. found the same pattern in a classroom: students who used LLMs to generate code did worse, but those who used them for explanations were fine.
+
+This isn't just a programming phenomenon. Bastani et al. ran a large trial in math education and found the same 17% penalty for students using an unguided AI tutor. Only when the tutor was redesigned to give hints instead of answers did the penalty disappear. Barcaui et al. showed that the damage isn't just immediate — AI-assisted students forgot material faster over three months, scoring 11 points lower on a delayed test.
+
+What ties these findings together is a concept from cognitive science. Oakley et al. argue that learning requires struggle — the effort of retrieving information, making errors, and building mental models is what creates durable knowledge. When AI removes that struggle by providing ready-made answers, it short-circuits the encoding process. You feel like you're learning because the work is getting done, but the knowledge isn't sticking. Rojas-Galeano et al. call this the "illusion of competence" — students think they understand more than they actually do.
+
+The most important takeaway for me as a student is that AI tools are not inherently good or bad for learning — they are what you make of them. Using AI as a tutor that explains concepts and answers questions seems safe and possibly beneficial. Using AI as a generator that produces work on your behalf appears to actively undermine comprehension. The research suggests I should treat AI like a study partner who can explain things, not like a contractor I hire to do my homework.
